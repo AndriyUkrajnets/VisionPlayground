@@ -1,0 +1,26 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets and media
+/Photos/
+/Videos/
+
+# Generated training data and image outputs
+/face_trained.yml
+/features.npy
+/labels.npy
+/sift_keypoints.jpg
+/subpixel5.png
